@@ -167,8 +167,3 @@ Charts: `results/chart_sorting.png`, `chart_knapsack.png`, `chart_dijkstra.png`,
   shortest-path distances.
 * **Limitations:** the trip-by-trip knapsack is greedy over trips (not a global optimum of the number of trips);
   NN has no worst-case guarantee; distances are symmetric.
-
-## Viva quick notes
-* Why Merge Sort? stable, worst case O(n log n). Why DP not greedy? greedy can waste capacity.
-* Knapsack complexity: time O(nW), space O(nW) (pseudo-polynomial). Dijkstra fails with negative edges.
-* NN is O(k²); exact TSP is O(k!) (or O(k²2^k) with Held–Karp).
