@@ -1,6 +1,6 @@
 # Mini-Courier Planner
 **Course:** Design & Analysis of Algorithms (ETCCDA302) – Capstone Assignment
-**Student:** _<your name, roll no.>_  **Faculty:** Dr. Shweta Agarwal
+**Student:** Naman Joshi roll no.: 25012730415
 
 A Python prototype of an intelligent courier planner. Given parcels and a road
 network it (1) prioritises parcels, (2) chooses the best parcels for each van trip,
