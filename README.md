@@ -161,7 +161,6 @@ Charts: `results/chart_sorting.png`, `chart_knapsack.png`, `chart_dijkstra.png`,
 ---
 ## Phase 5 – Result explanation and demonstration
 * Screenshots / output traces: `results/output_small.txt`, `output_medium.txt`, `output_large.txt`
-  (**add your own screenshots of the terminal runs here**).
 * Every number above can be reproduced with the commands in "How to run".
 * Result: all parcels are delivered; each trip carries the
   highest-value feasible load, and stops are ordered by nearest-neighbour on true
